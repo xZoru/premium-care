@@ -3,7 +3,6 @@ const links = [
   { href: "#approach", label: "Your visit" },
   { href: "#values", label: "Values" },
   { href: "#future", label: "Future" },
-  { href: "#contact", label: "Contact" },
 ];
 
 export default function Header() {

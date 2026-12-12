@@ -84,7 +84,7 @@ export default function Home() {
       <section id="approach" className="mx-auto max-w-6xl px-6 py-24">
         <div className="grid gap-14 md:grid-cols-12">
           <div className="md:col-span-4">
-            <h2 data-reveal className="font-display text-4xl font-light text-navy-deep md:sticky md:top-12 md:text-5xl">
+            <h2 data-reveal className="font-display text-4xl font-light text-navy-deep md:text-5xl">
               What a visit looks like
             </h2>
           </div>
