@@ -14,7 +14,7 @@ export default function VisitSteps({ steps }: { steps: VisitStep[] }) {
 
     const timer = window.setInterval(() => {
       setActiveStep((step) => (step + 1) % steps.length);
-    }, 6500);
+    }, 3250);
 
     return () => window.clearInterval(timer);
   }, [activeStep, isPaused, steps.length]);

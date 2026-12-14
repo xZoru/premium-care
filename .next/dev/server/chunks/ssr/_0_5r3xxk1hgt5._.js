@@ -183,7 +183,7 @@ function VisitSteps({ steps }) {
         if (isPaused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
         const timer = window.setInterval(()=>{
             setActiveStep((step)=>(step + 1) % steps.length);
-        }, 6500);
+        }, 3250);
         return ()=>window.clearInterval(timer);
     }, [
         activeStep,

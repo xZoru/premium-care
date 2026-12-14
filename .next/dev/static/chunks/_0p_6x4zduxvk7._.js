@@ -218,7 +218,7 @@ function VisitSteps({ steps }) {
                         "VisitSteps.useEffect.timer": (step)=>(step + 1) % steps.length
                     }["VisitSteps.useEffect.timer"]);
                 }
-            }["VisitSteps.useEffect.timer"], 6500);
+            }["VisitSteps.useEffect.timer"], 3250);
             return ({
                 "VisitSteps.useEffect": ()=>window.clearInterval(timer)
             })["VisitSteps.useEffect"];
