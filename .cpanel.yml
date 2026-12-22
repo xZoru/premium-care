@@ -3,5 +3,6 @@ deployment:
   tasks:
     - npm ci
     - npm run build
-    - /bin/mkdir -p "$HOME/public_html"
-    - /bin/cp -a out/. "$HOME/public_html/"
+    - export DEPLOYPATH=/home/ewcgszht/public_html/
+    - /bin/mkdir -p "$DEPLOYPATH"
+    - /bin/cp -a out/. "$DEPLOYPATH"
